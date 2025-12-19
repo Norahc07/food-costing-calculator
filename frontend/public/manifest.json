@@ -1,0 +1,19 @@
+{
+  "name": "Food Costing Calculator",
+  "short_name": "Food Costing",
+  "description": "Calculate your food costs, profit margins, and pricing for any food or beverage product",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
